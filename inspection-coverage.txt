@@ -1,0 +1,18 @@
+INTELLIJ INSPECTION COVERAGE
+
+Explicit matches: {'java': 95, 'typescript': 51}. 21 are outside the bundled Sonar way default profile. The other explicit rules pin overlapping default checks on.
+
+No complete one-to-one IntelliJ to Sonar conversion exists. Category overlap is not exact equivalence.
+Sonar defaults remain enabled in addition to explicit rules.
+Connected-mode server profiles override these standalone settings.
+Unused public API, cross-project usages, Spring bean resolution, Spring Data derived queries, Maven model resolution, SQL schema inspections, and many intention/refactoring actions are not replicated by this rule set.
+Type-dependent analysis requires successful project import and appropriate JDK/Node runtimes. Some Java checks require compiled classes.
+Quick fixes are rule-specific; an enabled warning does not guarantee an automatic fix.
+
+Bundled IntelliJ IDEA 2026.3 inspection declarations; no custom profile found. Declaration defaults are not a verified export of the active runtime profile. Dynamic inspections and other plugins may add checks.
+
+Rule IDs and ready status checked against installed analyzer metadata; TypeScript compatibility checked explicitly. No end-to-end diagnostic fixture run.
+
+See inspection-rule-map.json for every extracted declaration, rule title, category, and quick-fix availability. Unmapped declarations are explicitly marked; they were not silently treated as covered.
+
+Use settings.json for the complete setup, or merge sonarqube-rules.json into your User settings JSON for analysis settings only. Do not replace your entire settings file with the rules-only fragment. Alt+Enter shows available fixes. Open/save a source file to trigger analysis; check the Problems panel and SonarQube output.

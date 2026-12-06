@@ -1,0 +1,27 @@
+{
+  "name": "intellij-sql-highlighting",
+  "displayName": "IntelliJ-style Java SQL Highlighting",
+  "description": "Local declarative highlighting of SQL strings and text blocks in Java. Uses the configured editor palette.",
+  "publisher": "kenwa-local",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "grammars": [
+      {
+        "scopeName": "intellij.java.sql.injection",
+        "path": "./syntaxes/java-sql.tmLanguage.json",
+        "injectTo": [
+          "source.java"
+        ],
+        "embeddedLanguages": {
+          "meta.embedded.sql": "sql"
+        }
+      }
+    ]
+  }
+}

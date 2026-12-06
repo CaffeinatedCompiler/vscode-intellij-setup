@@ -1,0 +1,1303 @@
+{
+  "workbench.colorTheme": "IntelliJ IDEA New UI Light with Light Header",
+  "workbench.preferredLightColorTheme": "IntelliJ IDEA New UI Light with Light Header",
+  "workbench.iconTheme": "vscode-jetbrains-icon-theme-2023-light",
+  "window.autoDetectColorScheme": false,
+  "window.autoDetectHighContrast": false,
+  "workbench.sideBar.location": "left",
+  "workbench.editor.showTabs": "multiple",
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.enablePreviewFromQuickOpen": false,
+  "workbench.editor.tabSizing": "shrink",
+  "workbench.editor.highlightModifiedTabs": true,
+  "workbench.tree.indent": 16,
+  "explorer.compactFolders": false,
+  "explorer.autoReveal": true,
+  "breadcrumbs.enabled": true,
+  "editor.fontFamily": "'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace",
+  "editor.fontSize": 13,
+  "editor.fontLigatures": false,
+  "editor.lineHeight": 22,
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": false,
+  "editor.lineNumbers": "on",
+  "editor.renderLineHighlight": "all",
+  "editor.renderWhitespace": "selection",
+  "editor.guides.indentation": true,
+  "editor.guides.highlightActiveIndentation": true,
+  "editor.bracketPairColorization.enabled": false,
+  "editor.matchBrackets": "always",
+  "editor.detectIndentation": true,
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "editor.wordWrap": "off",
+  "editor.parameterHints.enabled": true,
+  "editor.hover.enabled": "on",
+  "editor.suggestSelection": "recentlyUsedByPrefix",
+  "editor.acceptSuggestionOnEnter": "smart",
+  "editor.tabCompletion": "on",
+  "editor.inlayHints.enabled": "on",
+  "editor.showUnused": true,
+  "editor.showDeprecated": true,
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.formatOnSave": false,
+  "files.autoSave": "onFocusChange",
+  "files.hotExit": "onExitAndWindowClose",
+  "diffEditor.renderSideBySide": true,
+  "git.blame.editorDecoration.enabled": true,
+  "git.blame.editorDecoration.template": "${authorName}, ${authorDateAgo} — ${subject}",
+  "git.blame.statusBarItem.enabled": true,
+  "zenMode.fullScreen": false,
+  "zenMode.centerLayout": false,
+  "zenMode.hideLineNumbers": false,
+  "terminal.integrated.fontFamily": "'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace",
+  "terminal.integrated.fontSize": 13,
+  "terminal.integrated.scrollback": 10000,
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "java.autobuild.enabled": true,
+  "java.completion.enabled": true,
+  "java.completion.postfix.enabled": true,
+  "java.completion.chain.enabled": true,
+  "js/ts.validate.enabled": true,
+  "js/ts.suggest.autoImports": true,
+  "js/ts.suggestionActions.enabled": true,
+  "java.debug.settings.hotCodeReplace": "auto",
+  "java.inlayHints.parameterNames.enabled": "literals",
+  "sonarlint.automaticAnalysis": true,
+  "sonarlint.rules": {
+    "java:S1065": {
+      "level": "on"
+    },
+    "java:S1066": {
+      "level": "on"
+    },
+    "java:S1068": {
+      "level": "on"
+    },
+    "java:S108": {
+      "level": "on"
+    },
+    "java:S1110": {
+      "level": "on"
+    },
+    "java:S1116": {
+      "level": "on"
+    },
+    "java:S1123": {
+      "level": "on"
+    },
+    "java:S1125": {
+      "level": "on"
+    },
+    "java:S1126": {
+      "level": "on"
+    },
+    "java:S1128": {
+      "level": "on"
+    },
+    "java:S1143": {
+      "level": "on"
+    },
+    "java:S1144": {
+      "level": "on"
+    },
+    "java:S1155": {
+      "level": "on"
+    },
+    "java:S1166": {
+      "level": "on"
+    },
+    "java:S1168": {
+      "level": "on"
+    },
+    "java:S1172": {
+      "level": "on"
+    },
+    "java:S1185": {
+      "level": "on"
+    },
+    "java:S1186": {
+      "level": "on"
+    },
+    "java:S1481": {
+      "level": "on"
+    },
+    "java:S1488": {
+      "level": "on"
+    },
+    "java:S1602": {
+      "level": "on"
+    },
+    "java:S1604": {
+      "level": "on"
+    },
+    "java:S1611": {
+      "level": "on"
+    },
+    "java:S1612": {
+      "level": "on"
+    },
+    "java:S1698": {
+      "level": "on"
+    },
+    "java:S1751": {
+      "level": "on"
+    },
+    "java:S1764": {
+      "level": "on"
+    },
+    "java:S1854": {
+      "level": "on"
+    },
+    "java:S1858": {
+      "level": "on"
+    },
+    "java:S1862": {
+      "level": "on"
+    },
+    "java:S1871": {
+      "level": "on"
+    },
+    "java:S1874": {
+      "level": "on"
+    },
+    "java:S1905": {
+      "level": "on"
+    },
+    "java:S1939": {
+      "level": "on"
+    },
+    "java:S1940": {
+      "level": "on"
+    },
+    "java:S2093": {
+      "level": "on"
+    },
+    "java:S2097": {
+      "level": "on"
+    },
+    "java:S2111": {
+      "level": "on"
+    },
+    "java:S2114": {
+      "level": "on"
+    },
+    "java:S2142": {
+      "level": "on"
+    },
+    "java:S2153": {
+      "level": "on"
+    },
+    "java:S2159": {
+      "level": "on"
+    },
+    "java:S2167": {
+      "level": "on"
+    },
+    "java:S2175": {
+      "level": "on"
+    },
+    "java:S2178": {
+      "level": "on"
+    },
+    "java:S2185": {
+      "level": "on"
+    },
+    "java:S2198": {
+      "level": "on"
+    },
+    "java:S2201": {
+      "level": "on"
+    },
+    "java:S2204": {
+      "level": "on"
+    },
+    "java:S2229": {
+      "level": "on"
+    },
+    "java:S2230": {
+      "level": "on"
+    },
+    "java:S2293": {
+      "level": "on"
+    },
+    "java:S2326": {
+      "level": "on"
+    },
+    "java:S2333": {
+      "level": "on"
+    },
+    "java:S2447": {
+      "level": "on"
+    },
+    "java:S2692": {
+      "level": "on"
+    },
+    "java:S2789": {
+      "level": "on"
+    },
+    "java:S2864": {
+      "level": "on"
+    },
+    "java:S2959": {
+      "level": "on"
+    },
+    "java:S3033": {
+      "level": "on"
+    },
+    "java:S3038": {
+      "level": "on"
+    },
+    "java:S3553": {
+      "level": "on"
+    },
+    "java:S3626": {
+      "level": "on"
+    },
+    "java:S3706": {
+      "level": "on"
+    },
+    "java:S3749": {
+      "level": "on"
+    },
+    "java:S3750": {
+      "level": "on"
+    },
+    "java:S3864": {
+      "level": "on"
+    },
+    "java:S3923": {
+      "level": "on"
+    },
+    "java:S3981": {
+      "level": "on"
+    },
+    "java:S3985": {
+      "level": "on"
+    },
+    "java:S4030": {
+      "level": "on"
+    },
+    "java:S4034": {
+      "level": "on"
+    },
+    "java:S4087": {
+      "level": "on"
+    },
+    "java:S4144": {
+      "level": "on"
+    },
+    "java:S4201": {
+      "level": "on"
+    },
+    "java:S4266": {
+      "level": "on"
+    },
+    "java:S4602": {
+      "level": "on"
+    },
+    "java:S4605": {
+      "level": "on"
+    },
+    "java:S5411": {
+      "level": "on"
+    },
+    "java:S5738": {
+      "level": "on"
+    },
+    "java:S6204": {
+      "level": "on"
+    },
+    "java:S6205": {
+      "level": "on"
+    },
+    "java:S6207": {
+      "level": "on"
+    },
+    "java:S6809": {
+      "level": "on"
+    },
+    "java:S6810": {
+      "level": "on"
+    },
+    "java:S6814": {
+      "level": "on"
+    },
+    "java:S6817": {
+      "level": "on"
+    },
+    "java:S6818": {
+      "level": "on"
+    },
+    "java:S6829": {
+      "level": "on"
+    },
+    "java:S6832": {
+      "level": "on"
+    },
+    "java:S7158": {
+      "level": "on"
+    },
+    "java:S7178": {
+      "level": "on"
+    },
+    "java:S888": {
+      "level": "on"
+    },
+    "java:S9341": {
+      "level": "on"
+    },
+    "java:S9361": {
+      "level": "on"
+    },
+    "typescript:S1066": {
+      "level": "on"
+    },
+    "typescript:S1068": {
+      "level": "on"
+    },
+    "typescript:S108": {
+      "level": "on"
+    },
+    "typescript:S1125": {
+      "level": "on"
+    },
+    "typescript:S1128": {
+      "level": "on"
+    },
+    "typescript:S1143": {
+      "level": "on"
+    },
+    "typescript:S1172": {
+      "level": "on"
+    },
+    "typescript:S1186": {
+      "level": "on"
+    },
+    "typescript:S1488": {
+      "level": "on"
+    },
+    "typescript:S1751": {
+      "level": "on"
+    },
+    "typescript:S1764": {
+      "level": "on"
+    },
+    "typescript:S1854": {
+      "level": "on"
+    },
+    "typescript:S1862": {
+      "level": "on"
+    },
+    "typescript:S1871": {
+      "level": "on"
+    },
+    "typescript:S1874": {
+      "level": "on"
+    },
+    "typescript:S1940": {
+      "level": "on"
+    },
+    "typescript:S2589": {
+      "level": "on"
+    },
+    "typescript:S2681": {
+      "level": "on"
+    },
+    "typescript:S2933": {
+      "level": "on"
+    },
+    "typescript:S3353": {
+      "level": "on"
+    },
+    "typescript:S3498": {
+      "level": "on"
+    },
+    "typescript:S3504": {
+      "level": "on"
+    },
+    "typescript:S3533": {
+      "level": "on"
+    },
+    "typescript:S3626": {
+      "level": "on"
+    },
+    "typescript:S3923": {
+      "level": "on"
+    },
+    "typescript:S3981": {
+      "level": "on"
+    },
+    "typescript:S4030": {
+      "level": "on"
+    },
+    "typescript:S4123": {
+      "level": "on"
+    },
+    "typescript:S4143": {
+      "level": "on"
+    },
+    "typescript:S4144": {
+      "level": "on"
+    },
+    "typescript:S4158": {
+      "level": "on"
+    },
+    "typescript:S4165": {
+      "level": "on"
+    },
+    "typescript:S4325": {
+      "level": "on"
+    },
+    "typescript:S4326": {
+      "level": "on"
+    },
+    "typescript:S4634": {
+      "level": "on"
+    },
+    "typescript:S4782": {
+      "level": "on"
+    },
+    "typescript:S4822": {
+      "level": "on"
+    },
+    "typescript:S6509": {
+      "level": "on"
+    },
+    "typescript:S6523": {
+      "level": "on"
+    },
+    "typescript:S6544": {
+      "level": "on"
+    },
+    "typescript:S6564": {
+      "level": "on"
+    },
+    "typescript:S6568": {
+      "level": "on"
+    },
+    "typescript:S6569": {
+      "level": "on"
+    },
+    "typescript:S6571": {
+      "level": "on"
+    },
+    "typescript:S6582": {
+      "level": "on"
+    },
+    "typescript:S6606": {
+      "level": "on"
+    },
+    "typescript:S6647": {
+      "level": "on"
+    },
+    "typescript:S6671": {
+      "level": "on"
+    },
+    "typescript:S888": {
+      "level": "on"
+    },
+    "typescript:S905": {
+      "level": "on"
+    },
+    "typescript:S9383": {
+      "level": "on"
+    }
+  },
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.tabSize": 4
+  },
+  "[javascript][javascriptreact][typescript][typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 2
+  },
+  "[html][css][scss][json][jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 2
+  },
+  "editor.fontWeight": "400",
+  "editor.letterSpacing": 0,
+  "editor.tokenColorCustomizations": {
+    "[IntelliJ IDEA New UI Light with Light Header]": {
+      "textMateRules": [
+        {
+          "name": "IntelliJ Light: default identifiers",
+          "scope": [
+            "source.java",
+            "source.java variable",
+            "source.java support.variable",
+            "source.java entity.name.type",
+            "source.java entity.other.inherited-class",
+            "source.java support.class",
+            "source.java entity.name.namespace",
+            "source.ts",
+            "source.ts variable",
+            "source.ts support.variable",
+            "source.ts entity.name.type",
+            "source.ts entity.other.inherited-class",
+            "source.ts support.class",
+            "source.ts entity.name.namespace",
+            "source.tsx",
+            "source.tsx variable",
+            "source.tsx support.variable",
+            "source.tsx entity.name.type",
+            "source.tsx entity.other.inherited-class",
+            "source.tsx support.class",
+            "source.tsx entity.name.namespace"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: keywords",
+          "scope": [
+            "source.java keyword",
+            "source.java storage",
+            "source.java constant.language",
+            "source.java variable.language",
+            "source.ts keyword",
+            "source.ts storage",
+            "source.ts constant.language",
+            "source.ts variable.language",
+            "source.tsx keyword",
+            "source.tsx storage",
+            "source.tsx constant.language",
+            "source.tsx variable.language"
+          ],
+          "settings": {
+            "foreground": "#0033B3",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: operators and punctuation",
+          "scope": [
+            "source.java keyword.operator",
+            "source.java punctuation",
+            "source.ts keyword.operator",
+            "source.ts punctuation",
+            "source.tsx keyword.operator",
+            "source.tsx punctuation"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: word operators",
+          "scope": [
+            "source.java keyword.operator.expression",
+            "source.java keyword.operator.new",
+            "source.java keyword.operator.instanceof",
+            "source.java keyword.operator.typeof",
+            "source.java keyword.operator.expression.of",
+            "source.java keyword.operator.expression.in",
+            "source.ts keyword.operator.expression",
+            "source.ts keyword.operator.new",
+            "source.ts keyword.operator.instanceof",
+            "source.ts keyword.operator.typeof",
+            "source.ts keyword.operator.expression.of",
+            "source.ts keyword.operator.expression.in",
+            "source.tsx keyword.operator.expression",
+            "source.tsx keyword.operator.new",
+            "source.tsx keyword.operator.instanceof",
+            "source.tsx keyword.operator.typeof",
+            "source.tsx keyword.operator.expression.of",
+            "source.tsx keyword.operator.expression.in"
+          ],
+          "settings": {
+            "foreground": "#0033B3",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: class and interface names",
+          "scope": [
+            "source.java entity.name.type",
+            "source.java entity.other.inherited-class",
+            "source.java support.class",
+            "source.ts entity.name.type",
+            "source.ts entity.other.inherited-class",
+            "source.ts support.class",
+            "source.tsx entity.name.type",
+            "source.tsx entity.other.inherited-class",
+            "source.tsx support.class"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: primitive types",
+          "scope": [
+            "source.java storage.type.primitive",
+            "source.java support.type.primitive",
+            "source.ts storage.type.primitive",
+            "source.ts support.type.primitive",
+            "source.tsx storage.type.primitive",
+            "source.tsx support.type.primitive"
+          ],
+          "settings": {
+            "foreground": "#0033B3",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: numeric literals",
+          "scope": [
+            "source.java constant.numeric",
+            "source.ts constant.numeric",
+            "source.tsx constant.numeric"
+          ],
+          "settings": {
+            "foreground": "#1750EB",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: strings",
+          "scope": [
+            "source.java string",
+            "source.java punctuation.definition.string",
+            "source.ts string",
+            "source.ts punctuation.definition.string",
+            "source.tsx string",
+            "source.tsx punctuation.definition.string"
+          ],
+          "settings": {
+            "foreground": "#067D17",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: escapes",
+          "scope": [
+            "source.java constant.character.escape",
+            "source.ts constant.character.escape",
+            "source.tsx constant.character.escape"
+          ],
+          "settings": {
+            "foreground": "#0037A6",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: comments",
+          "scope": [
+            "source.java comment",
+            "source.java comment.block.documentation",
+            "source.java punctuation.definition.comment",
+            "source.java comment keyword",
+            "source.java comment entity.name",
+            "source.java comment variable",
+            "source.ts comment",
+            "source.ts comment.block.documentation",
+            "source.ts punctuation.definition.comment",
+            "source.ts comment keyword",
+            "source.ts comment entity.name",
+            "source.ts comment variable",
+            "source.tsx comment",
+            "source.tsx comment.block.documentation",
+            "source.tsx punctuation.definition.comment",
+            "source.tsx comment keyword",
+            "source.tsx comment entity.name",
+            "source.tsx comment variable"
+          ],
+          "settings": {
+            "foreground": "#8C8C8C",
+            "fontStyle": "italic"
+          }
+        },
+        {
+          "name": "IntelliJ Light: fields and object keys",
+          "scope": [
+            "source.java variable.other.property",
+            "source.java variable.other.object.property",
+            "source.java variable.other.field",
+            "source.java meta.object-literal.key",
+            "source.java meta.object-literal.key entity.name.function",
+            "source.ts variable.other.property",
+            "source.ts variable.other.object.property",
+            "source.ts variable.other.field",
+            "source.ts meta.object-literal.key",
+            "source.ts meta.object-literal.key entity.name.function",
+            "source.tsx variable.other.property",
+            "source.tsx variable.other.object.property",
+            "source.tsx variable.other.field",
+            "source.tsx meta.object-literal.key",
+            "source.tsx meta.object-literal.key entity.name.function"
+          ],
+          "settings": {
+            "foreground": "#871094",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: parameters",
+          "scope": [
+            "source.java variable.parameter",
+            "source.ts variable.parameter",
+            "source.tsx variable.parameter"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: Java method names",
+          "scope": [
+            "source.java entity.name.function"
+          ],
+          "settings": {
+            "foreground": "#00627A",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: Java method calls",
+          "scope": [
+            "source.java meta.function-call entity.name.function",
+            "source.java meta.function-call support.function"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: Java annotations",
+          "scope": [
+            "source.java storage.type.annotation",
+            "source.java entity.name.type.annotation",
+            "source.java punctuation.definition.annotation"
+          ],
+          "settings": {
+            "foreground": "#9E880D",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: TypeScript functions",
+          "scope": [
+            "source.ts entity.name.function",
+            "source.ts support.function",
+            "source.tsx entity.name.function",
+            "source.tsx support.function"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": "italic"
+          }
+        },
+        {
+          "name": "IntelliJ Light: TypeScript decorators",
+          "scope": [
+            "source.ts meta.decorator",
+            "source.ts meta.decorator entity.name.function",
+            "source.ts meta.decorator punctuation.definition",
+            "source.tsx meta.decorator",
+            "source.tsx meta.decorator entity.name.function",
+            "source.tsx meta.decorator punctuation.definition"
+          ],
+          "settings": {
+            "foreground": "#9E880D",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: TypeScript imports",
+          "scope": [
+            "source.ts meta.import variable.other.readwrite.alias",
+            "source.ts meta.import variable.other.readwrite",
+            "source.tsx meta.import variable.other.readwrite.alias",
+            "source.tsx meta.import variable.other.readwrite"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: embedded SQL text",
+          "scope": [
+            "source.java meta.embedded.sql",
+            "source.ts meta.embedded.sql",
+            "source.tsx meta.embedded.sql"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: embedded SQL identifiers",
+          "scope": [
+            "source.java meta.embedded.sql entity",
+            "source.java meta.embedded.sql variable",
+            "source.java meta.embedded.sql support",
+            "source.java meta.embedded.sql constant.other",
+            "source.ts meta.embedded.sql entity",
+            "source.ts meta.embedded.sql variable",
+            "source.ts meta.embedded.sql support",
+            "source.ts meta.embedded.sql constant.other",
+            "source.tsx meta.embedded.sql entity",
+            "source.tsx meta.embedded.sql variable",
+            "source.tsx meta.embedded.sql support",
+            "source.tsx meta.embedded.sql constant.other"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: embedded SQL keywords",
+          "scope": [
+            "source.java meta.embedded.sql keyword",
+            "source.java meta.embedded.sql storage",
+            "source.ts meta.embedded.sql keyword",
+            "source.ts meta.embedded.sql storage",
+            "source.tsx meta.embedded.sql keyword",
+            "source.tsx meta.embedded.sql storage"
+          ],
+          "settings": {
+            "foreground": "#0033B3",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: embedded SQL operators",
+          "scope": [
+            "source.java meta.embedded.sql keyword.operator",
+            "source.java meta.embedded.sql punctuation",
+            "source.ts meta.embedded.sql keyword.operator",
+            "source.ts meta.embedded.sql punctuation",
+            "source.tsx meta.embedded.sql keyword.operator",
+            "source.tsx meta.embedded.sql punctuation"
+          ],
+          "settings": {
+            "foreground": "#080808",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: embedded SQL strings",
+          "scope": [
+            "source.java meta.embedded.sql string",
+            "source.java meta.embedded.sql punctuation.definition.string",
+            "source.ts meta.embedded.sql string",
+            "source.ts meta.embedded.sql punctuation.definition.string",
+            "source.tsx meta.embedded.sql string",
+            "source.tsx meta.embedded.sql punctuation.definition.string"
+          ],
+          "settings": {
+            "foreground": "#067D17",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: embedded SQL numbers",
+          "scope": [
+            "source.java meta.embedded.sql constant.numeric",
+            "source.ts meta.embedded.sql constant.numeric",
+            "source.tsx meta.embedded.sql constant.numeric"
+          ],
+          "settings": {
+            "foreground": "#1750EB",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "IntelliJ Light: embedded SQL functions",
+          "scope": [
+            "source.java meta.embedded.sql support.function",
+            "source.java meta.embedded.sql entity.name.function",
+            "source.ts meta.embedded.sql support.function",
+            "source.ts meta.embedded.sql entity.name.function",
+            "source.tsx meta.embedded.sql support.function",
+            "source.tsx meta.embedded.sql entity.name.function"
+          ],
+          "settings": {
+            "foreground": "#00627A",
+            "fontStyle": "italic"
+          }
+        },
+        {
+          "name": "IntelliJ Light: embedded SQL comments",
+          "scope": [
+            "source.java meta.embedded.sql comment",
+            "source.ts meta.embedded.sql comment",
+            "source.tsx meta.embedded.sql comment"
+          ],
+          "settings": {
+            "foreground": "#8C8C8C",
+            "fontStyle": "italic"
+          }
+        }
+      ]
+    }
+  },
+  "editor.semanticTokenColorCustomizations": {
+    "[IntelliJ IDEA New UI Light with Light Header]": {
+      "rules": {
+        "*": {
+          "bold": false
+        },
+        "namespace:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "class:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "interface:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "enum:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "type:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "record:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "parameter:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "recordComponent:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "keyword:java": {
+          "foreground": "#0033B3",
+          "bold": false,
+          "italic": false
+        },
+        "modifier:java": {
+          "foreground": "#0033B3",
+          "bold": false,
+          "italic": false
+        },
+        "property:java": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": false
+        },
+        "enumMember:java": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": true
+        },
+        "annotation:java": {
+          "foreground": "#9E880D",
+          "bold": false,
+          "italic": false
+        },
+        "decorator:java": {
+          "foreground": "#9E880D",
+          "bold": false,
+          "italic": false
+        },
+        "typeParameter:java": {
+          "foreground": "#007E8A",
+          "bold": false,
+          "italic": false
+        },
+        "variable:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "annotationMember:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "method:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "method.declaration:java": {
+          "foreground": "#00627A",
+          "bold": false,
+          "italic": false
+        },
+        "method.static:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": true
+        },
+        "method.static.declaration:java": {
+          "foreground": "#00627A",
+          "bold": false,
+          "italic": true
+        },
+        "*.constructor:java": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "*.constructor.declaration:java": {
+          "foreground": "#00627A",
+          "bold": false,
+          "italic": false
+        },
+        "property.static:java": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": true
+        },
+        "namespace:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "class:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "interface:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "enum:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "type:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "record:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "parameter:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "recordComponent:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "keyword:typescript": {
+          "foreground": "#0033B3",
+          "bold": false,
+          "italic": false
+        },
+        "modifier:typescript": {
+          "foreground": "#0033B3",
+          "bold": false,
+          "italic": false
+        },
+        "property:typescript": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": false
+        },
+        "enumMember:typescript": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": false
+        },
+        "annotation:typescript": {
+          "foreground": "#9E880D",
+          "bold": false,
+          "italic": false
+        },
+        "decorator:typescript": {
+          "foreground": "#9E880D",
+          "bold": false,
+          "italic": false
+        },
+        "typeParameter:typescript": {
+          "foreground": "#20999D",
+          "bold": false,
+          "italic": false
+        },
+        "variable:typescript": {
+          "foreground": "#2A8C7C",
+          "bold": false,
+          "italic": false
+        },
+        "function:typescript": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": true
+        },
+        "function.declaration:typescript": {
+          "foreground": "#00627A",
+          "bold": false,
+          "italic": true
+        },
+        "method:typescript": {
+          "foreground": "#914C07",
+          "bold": false,
+          "italic": false
+        },
+        "method.declaration:typescript": {
+          "foreground": "#00627A",
+          "bold": false,
+          "italic": false
+        },
+        "property.static:typescript": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": true
+        },
+        "namespace:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "class:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "interface:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "enum:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "type:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "record:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "parameter:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "recordComponent:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": false
+        },
+        "keyword:typescriptreact": {
+          "foreground": "#0033B3",
+          "bold": false,
+          "italic": false
+        },
+        "modifier:typescriptreact": {
+          "foreground": "#0033B3",
+          "bold": false,
+          "italic": false
+        },
+        "property:typescriptreact": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": false
+        },
+        "enumMember:typescriptreact": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": false
+        },
+        "annotation:typescriptreact": {
+          "foreground": "#9E880D",
+          "bold": false,
+          "italic": false
+        },
+        "decorator:typescriptreact": {
+          "foreground": "#9E880D",
+          "bold": false,
+          "italic": false
+        },
+        "typeParameter:typescriptreact": {
+          "foreground": "#20999D",
+          "bold": false,
+          "italic": false
+        },
+        "variable:typescriptreact": {
+          "foreground": "#2A8C7C",
+          "bold": false,
+          "italic": false
+        },
+        "function:typescriptreact": {
+          "foreground": "#080808",
+          "bold": false,
+          "italic": true
+        },
+        "function.declaration:typescriptreact": {
+          "foreground": "#00627A",
+          "bold": false,
+          "italic": true
+        },
+        "method:typescriptreact": {
+          "foreground": "#914C07",
+          "bold": false,
+          "italic": false
+        },
+        "method.declaration:typescriptreact": {
+          "foreground": "#00627A",
+          "bold": false,
+          "italic": false
+        },
+        "property.static:typescriptreact": {
+          "foreground": "#871094",
+          "bold": false,
+          "italic": true
+        }
+      }
+    }
+  },
+  "workbench.colorCustomizations": {
+    "[IntelliJ IDEA New UI Light with Light Header]": {
+      "editor.foreground": "#080808",
+      "editor.background": "#FFFFFF",
+      "editor.lineHighlightBackground": "#F5F8FE",
+      "editorLineNumber.foreground": "#AEB3C2",
+      "editorLineNumber.activeForeground": "#767A8A",
+      "editor.selectionBackground": "#A6D2FF",
+      "editor.wordHighlightBackground": "#EDEBFC",
+      "editor.wordHighlightStrongBackground": "#FCE8F4",
+      "editorInlayHint.foreground": "#7A7A7A",
+      "editorInlayHint.background": "#EDEDED"
+    }
+  }
+}

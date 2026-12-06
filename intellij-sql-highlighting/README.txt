@@ -1,0 +1,1 @@
+Local grammar-only extension: no executable extension code, dependencies, database connections, or source edits. Detects common SQL statement prefixes in Java quoted strings and text blocks. Heuristic detection cannot reproduce every IntelliJ SQL injection. Install the supplied VSIX on another machine as described in the main README.

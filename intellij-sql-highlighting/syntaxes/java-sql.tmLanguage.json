@@ -1,0 +1,57 @@
+{
+  "scopeName": "intellij.java.sql.injection",
+  "injectionSelector": "L:source.java -comment -string",
+  "patterns": [
+    {
+      "name": "string.quoted.multi.java",
+      "begin": "(\"\"\")",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.string.begin.java"
+        }
+      },
+      "end": "(\"\"\")",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.string.end.java"
+        }
+      },
+      "patterns": [
+        {
+          "begin": "(?=\\s*(?i:select|insert\\s+into|update|delete\\s+from|with|create\\s+(?:table|index|view)|alter\\s+table|drop\\s+(?:table|index|view)|from|where|order\\s+by)\\b)",
+          "end": "(?=\"\"\")",
+          "name": "meta.embedded.sql",
+          "patterns": [
+            {
+              "include": "source.sql"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "begin": "(\")(?=\\s*(?i:select|insert\\s+into|update|delete\\s+from|with|create\\s+(?:table|index|view)|alter\\s+table|drop\\s+(?:table|index|view)|from|where|order\\s+by)\\b)",
+      "beginCaptures": {
+        "1": {
+          "name": "punctuation.definition.string.begin.java"
+        }
+      },
+      "end": "(\")",
+      "endCaptures": {
+        "1": {
+          "name": "punctuation.definition.string.end.java"
+        }
+      },
+      "contentName": "meta.embedded.sql",
+      "patterns": [
+        {
+          "match": "\\\\.",
+          "name": "constant.character.escape.java"
+        },
+        {
+          "include": "source.sql"
+        }
+      ]
+    }
+  ]
+}

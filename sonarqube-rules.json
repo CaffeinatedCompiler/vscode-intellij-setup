@@ -1,0 +1,443 @@
+{
+  "sonarlint.automaticAnalysis": true,
+  "sonarlint.rules": {
+    "java:S1065": {
+      "level": "on"
+    },
+    "java:S1066": {
+      "level": "on"
+    },
+    "java:S1068": {
+      "level": "on"
+    },
+    "java:S108": {
+      "level": "on"
+    },
+    "java:S1110": {
+      "level": "on"
+    },
+    "java:S1116": {
+      "level": "on"
+    },
+    "java:S1123": {
+      "level": "on"
+    },
+    "java:S1125": {
+      "level": "on"
+    },
+    "java:S1126": {
+      "level": "on"
+    },
+    "java:S1128": {
+      "level": "on"
+    },
+    "java:S1143": {
+      "level": "on"
+    },
+    "java:S1144": {
+      "level": "on"
+    },
+    "java:S1155": {
+      "level": "on"
+    },
+    "java:S1166": {
+      "level": "on"
+    },
+    "java:S1168": {
+      "level": "on"
+    },
+    "java:S1172": {
+      "level": "on"
+    },
+    "java:S1185": {
+      "level": "on"
+    },
+    "java:S1186": {
+      "level": "on"
+    },
+    "java:S1481": {
+      "level": "on"
+    },
+    "java:S1488": {
+      "level": "on"
+    },
+    "java:S1602": {
+      "level": "on"
+    },
+    "java:S1604": {
+      "level": "on"
+    },
+    "java:S1611": {
+      "level": "on"
+    },
+    "java:S1612": {
+      "level": "on"
+    },
+    "java:S1698": {
+      "level": "on"
+    },
+    "java:S1751": {
+      "level": "on"
+    },
+    "java:S1764": {
+      "level": "on"
+    },
+    "java:S1854": {
+      "level": "on"
+    },
+    "java:S1858": {
+      "level": "on"
+    },
+    "java:S1862": {
+      "level": "on"
+    },
+    "java:S1871": {
+      "level": "on"
+    },
+    "java:S1874": {
+      "level": "on"
+    },
+    "java:S1905": {
+      "level": "on"
+    },
+    "java:S1939": {
+      "level": "on"
+    },
+    "java:S1940": {
+      "level": "on"
+    },
+    "java:S2093": {
+      "level": "on"
+    },
+    "java:S2097": {
+      "level": "on"
+    },
+    "java:S2111": {
+      "level": "on"
+    },
+    "java:S2114": {
+      "level": "on"
+    },
+    "java:S2142": {
+      "level": "on"
+    },
+    "java:S2153": {
+      "level": "on"
+    },
+    "java:S2159": {
+      "level": "on"
+    },
+    "java:S2167": {
+      "level": "on"
+    },
+    "java:S2175": {
+      "level": "on"
+    },
+    "java:S2178": {
+      "level": "on"
+    },
+    "java:S2185": {
+      "level": "on"
+    },
+    "java:S2198": {
+      "level": "on"
+    },
+    "java:S2201": {
+      "level": "on"
+    },
+    "java:S2204": {
+      "level": "on"
+    },
+    "java:S2229": {
+      "level": "on"
+    },
+    "java:S2230": {
+      "level": "on"
+    },
+    "java:S2293": {
+      "level": "on"
+    },
+    "java:S2326": {
+      "level": "on"
+    },
+    "java:S2333": {
+      "level": "on"
+    },
+    "java:S2447": {
+      "level": "on"
+    },
+    "java:S2692": {
+      "level": "on"
+    },
+    "java:S2789": {
+      "level": "on"
+    },
+    "java:S2864": {
+      "level": "on"
+    },
+    "java:S2959": {
+      "level": "on"
+    },
+    "java:S3033": {
+      "level": "on"
+    },
+    "java:S3038": {
+      "level": "on"
+    },
+    "java:S3553": {
+      "level": "on"
+    },
+    "java:S3626": {
+      "level": "on"
+    },
+    "java:S3706": {
+      "level": "on"
+    },
+    "java:S3749": {
+      "level": "on"
+    },
+    "java:S3750": {
+      "level": "on"
+    },
+    "java:S3864": {
+      "level": "on"
+    },
+    "java:S3923": {
+      "level": "on"
+    },
+    "java:S3981": {
+      "level": "on"
+    },
+    "java:S3985": {
+      "level": "on"
+    },
+    "java:S4030": {
+      "level": "on"
+    },
+    "java:S4034": {
+      "level": "on"
+    },
+    "java:S4087": {
+      "level": "on"
+    },
+    "java:S4144": {
+      "level": "on"
+    },
+    "java:S4201": {
+      "level": "on"
+    },
+    "java:S4266": {
+      "level": "on"
+    },
+    "java:S4602": {
+      "level": "on"
+    },
+    "java:S4605": {
+      "level": "on"
+    },
+    "java:S5411": {
+      "level": "on"
+    },
+    "java:S5738": {
+      "level": "on"
+    },
+    "java:S6204": {
+      "level": "on"
+    },
+    "java:S6205": {
+      "level": "on"
+    },
+    "java:S6207": {
+      "level": "on"
+    },
+    "java:S6809": {
+      "level": "on"
+    },
+    "java:S6810": {
+      "level": "on"
+    },
+    "java:S6814": {
+      "level": "on"
+    },
+    "java:S6817": {
+      "level": "on"
+    },
+    "java:S6818": {
+      "level": "on"
+    },
+    "java:S6829": {
+      "level": "on"
+    },
+    "java:S6832": {
+      "level": "on"
+    },
+    "java:S7158": {
+      "level": "on"
+    },
+    "java:S7178": {
+      "level": "on"
+    },
+    "java:S888": {
+      "level": "on"
+    },
+    "java:S9341": {
+      "level": "on"
+    },
+    "java:S9361": {
+      "level": "on"
+    },
+    "typescript:S1066": {
+      "level": "on"
+    },
+    "typescript:S1068": {
+      "level": "on"
+    },
+    "typescript:S108": {
+      "level": "on"
+    },
+    "typescript:S1125": {
+      "level": "on"
+    },
+    "typescript:S1128": {
+      "level": "on"
+    },
+    "typescript:S1143": {
+      "level": "on"
+    },
+    "typescript:S1172": {
+      "level": "on"
+    },
+    "typescript:S1186": {
+      "level": "on"
+    },
+    "typescript:S1488": {
+      "level": "on"
+    },
+    "typescript:S1751": {
+      "level": "on"
+    },
+    "typescript:S1764": {
+      "level": "on"
+    },
+    "typescript:S1854": {
+      "level": "on"
+    },
+    "typescript:S1862": {
+      "level": "on"
+    },
+    "typescript:S1871": {
+      "level": "on"
+    },
+    "typescript:S1874": {
+      "level": "on"
+    },
+    "typescript:S1940": {
+      "level": "on"
+    },
+    "typescript:S2589": {
+      "level": "on"
+    },
+    "typescript:S2681": {
+      "level": "on"
+    },
+    "typescript:S2933": {
+      "level": "on"
+    },
+    "typescript:S3353": {
+      "level": "on"
+    },
+    "typescript:S3498": {
+      "level": "on"
+    },
+    "typescript:S3504": {
+      "level": "on"
+    },
+    "typescript:S3533": {
+      "level": "on"
+    },
+    "typescript:S3626": {
+      "level": "on"
+    },
+    "typescript:S3923": {
+      "level": "on"
+    },
+    "typescript:S3981": {
+      "level": "on"
+    },
+    "typescript:S4030": {
+      "level": "on"
+    },
+    "typescript:S4123": {
+      "level": "on"
+    },
+    "typescript:S4143": {
+      "level": "on"
+    },
+    "typescript:S4144": {
+      "level": "on"
+    },
+    "typescript:S4158": {
+      "level": "on"
+    },
+    "typescript:S4165": {
+      "level": "on"
+    },
+    "typescript:S4325": {
+      "level": "on"
+    },
+    "typescript:S4326": {
+      "level": "on"
+    },
+    "typescript:S4634": {
+      "level": "on"
+    },
+    "typescript:S4782": {
+      "level": "on"
+    },
+    "typescript:S4822": {
+      "level": "on"
+    },
+    "typescript:S6509": {
+      "level": "on"
+    },
+    "typescript:S6523": {
+      "level": "on"
+    },
+    "typescript:S6544": {
+      "level": "on"
+    },
+    "typescript:S6564": {
+      "level": "on"
+    },
+    "typescript:S6568": {
+      "level": "on"
+    },
+    "typescript:S6569": {
+      "level": "on"
+    },
+    "typescript:S6571": {
+      "level": "on"
+    },
+    "typescript:S6582": {
+      "level": "on"
+    },
+    "typescript:S6606": {
+      "level": "on"
+    },
+    "typescript:S6647": {
+      "level": "on"
+    },
+    "typescript:S6671": {
+      "level": "on"
+    },
+    "typescript:S888": {
+      "level": "on"
+    },
+    "typescript:S905": {
+      "level": "on"
+    },
+    "typescript:S9383": {
+      "level": "on"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "k--kato.intellij-idea-keybindings",
+    "compassak.intellij-idea-new-ui",
+    "chadalen.vscode-jetbrains-icon-theme",
+    "vscjava.vscode-java-pack",
+    "vmware.vscode-boot-dev-pack",
+    "angular.ng-template",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "sonarsource.sonarlint-vscode"
+  ]
+}

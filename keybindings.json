@@ -1,0 +1,42 @@
+[
+  {
+    "key": "shift+f9",
+    "command": "-workbench.action.debug.run",
+    "when": "debuggersAvailable && !inDebugMode && !terminalFocus"
+  },
+  {
+    "key": "shift+f9",
+    "command": "workbench.action.debug.start",
+    "when": "debuggersAvailable && debugState == 'inactive' && !terminalFocus"
+  },
+  {
+    "key": "shift+f10",
+    "command": "-workbench.action.tasks.reRunTask",
+    "when": "taskCommandsRegistered && !terminalFocus"
+  },
+  {
+    "key": "shift+f10",
+    "command": "workbench.action.debug.run",
+    "when": "debuggersAvailable && debugState == 'inactive' && !terminalFocus"
+  },
+  {
+    "key": "ctrl+k",
+    "command": "workbench.view.scm",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "ctrl+alt+o",
+    "command": "editor.action.organizeImports",
+    "when": "editorTextFocus && !editorReadonly"
+  },
+  {
+    "key": "alt+f7",
+    "command": "editor.action.referenceSearch.trigger",
+    "when": "editorTextFocus && editorHasReferenceProvider"
+  },
+  {
+    "key": "ctrl+shift+f12",
+    "command": "workbench.action.toggleZenMode",
+    "when": "!terminalFocus"
+  }
+]

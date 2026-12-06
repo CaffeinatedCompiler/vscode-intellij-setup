@@ -1,0 +1,91 @@
+{
+  "DEFAULT_ATTRIBUTE": {
+    "FOREGROUND": "174ad4"
+  },
+  "DEFAULT_BLOCK_COMMENT": {
+    "FOREGROUND": "8c8c8c",
+    "FONT_TYPE": "2"
+  },
+  "DEFAULT_CONSTANT": {
+    "FOREGROUND": "871094",
+    "FONT_TYPE": "2"
+  },
+  "DEFAULT_DOC_COMMENT": {
+    "FOREGROUND": "8c8c8c",
+    "FONT_TYPE": "2"
+  },
+  "DEFAULT_DOC_COMMENT_TAG": {
+    "EFFECT_COLOR": "999999",
+    "EFFECT_TYPE": "1"
+  },
+  "DEFAULT_DOC_COMMENT_TAG_VALUE": {
+    "FOREGROUND": "3d3d3d",
+    "FONT_TYPE": "2"
+  },
+  "DEFAULT_ENTITY": {
+    "FOREGROUND": "174be6"
+  },
+  "DEFAULT_FUNCTION_DECLARATION": {
+    "FOREGROUND": "627a"
+  },
+  "DEFAULT_INSTANCE_FIELD": {
+    "FOREGROUND": "871094"
+  },
+  "DEFAULT_INVALID_STRING_ESCAPE": {
+    "FOREGROUND": "67d17",
+    "BACKGROUND": "ffcccc"
+  },
+  "DEFAULT_KEYWORD": {
+    "FOREGROUND": "33b3"
+  },
+  "DEFAULT_LABEL": {
+    "EFFECT_COLOR": "808080",
+    "EFFECT_TYPE": "1"
+  },
+  "DEFAULT_LINE_COMMENT": {
+    "FOREGROUND": "8c8c8c",
+    "FONT_TYPE": "2"
+  },
+  "DEFAULT_METADATA": {
+    "FOREGROUND": "9e880d"
+  },
+  "DEFAULT_NUMBER": {
+    "FOREGROUND": "1750eb"
+  },
+  "DEFAULT_STATIC_FIELD": {
+    "FOREGROUND": "871094",
+    "FONT_TYPE": "2"
+  },
+  "DEFAULT_STATIC_METHOD": {
+    "FOREGROUND": "627a",
+    "FONT_TYPE": "2"
+  },
+  "DEFAULT_STRING": {
+    "FOREGROUND": "67d17"
+  },
+  "DEFAULT_VALID_STRING_ESCAPE": {
+    "FOREGROUND": "37a6"
+  },
+  "JS.GLOBAL_VARIABLE": {
+    "FOREGROUND": "830091"
+  },
+  "JS.JSX_CLIENT_COMPONENT": {
+    "FOREGROUND": "AD6339"
+  },
+  "JS.LOCAL_VARIABLE": {
+    "FOREGROUND": "2A8C7C"
+  },
+  "JS.REGEXP": {
+    "FOREGROUND": "264eff"
+  },
+  "STATIC_METHOD_ATTRIBUTES": {
+    "FONT_TYPE": "2"
+  },
+  "TEXT": {
+    "FOREGROUND": "80808",
+    "BACKGROUND": "ffffff"
+  },
+  "TYPE_PARAMETER_NAME_ATTRIBUTES": {
+    "FOREGROUND": "7e8a"
+  }
+}
